@@ -1,0 +1,46 @@
+Copyright © Actea Inc. (https://actea.earth) All rights reserved. Patent pending.
+
+This repository contains three separately licensed components. Please read
+the summaries below before use; the full legal terms are in LICENSE (for the
+model) and in the file headers / data records (for the helpers and data).
+
+---
+
+1. lfd_model.ipynb  —  Actea Research Source License (ARSL) v1.0
+
+   The Lagrangian Flux Decomposition (LFD) model itself. Proprietary to
+   Actea, patent pending. Full terms in LICENSE. In plain English:
+
+     + You may read, run, modify, and share this code for non-commercial
+       academic research and education.
+     - You may NOT use it commercially, deploy it as a hosted service or
+       API, use it for regulatory or permitting processes (including mCDR
+       permitting), or use it to generate or verify carbon removal credits.
+     - Your patent rights are limited to non-commercial academic research
+       only. Commercial patent rights are reserved.
+     - Outputs generated with this code are also restricted to non-commercial
+       use.
+
+   Commercial licenses (including for mCDR permitting, carbon credit
+   generation, and commercial deployment) are available. Contact:
+     info@actea.earth
+
+
+2. lfd_helper.py  —  MIT License
+
+   Generic physics and carbonate-chemistry utilities (Wanninkhof air–sea
+   flux, CO2SYS-style carbonate equilibrium approximations, geometric
+   helpers). Nothing proprietary; use freely per the MIT terms in the file
+   header.
+
+
+3. publication_data/  —  CC BY-NC 4.0
+
+   Environmental inputs, trajectory positions, and reference results.
+   Free to use, share, and adapt for non-commercial purposes with
+   attribution. Details at https://creativecommons.org/licenses/by-nc/4.0/
+
+
+---
+
+Citation (for all three components): <paper citation>
